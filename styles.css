@@ -207,8 +207,8 @@ em { font-style: italic; }
 
 /* ============================================================
    ACTO 2 · EL GIRO (pin + kinetic)
+   La caja del stage la maneja el motor: aquí solo estética.
    ============================================================ */
-.turn { position: relative; width: 100%; height: 100%; }
 .turn__photo {
   position: absolute; right: 0; top: 0; bottom: 0;
   width: min(52%, 620px); overflow: clip;
@@ -331,13 +331,14 @@ em { font-style: italic; }
 
 /* ============================================================
    ACTO 5 · EL PEDIDO (scrub · PICO)
+   Frases como subtítulos de cine bajo el marco del video.
    ============================================================ */
-.peak { position: relative; width: 100%; height: 100%; }
 .peak__center {
   position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  padding-bottom: 12vh;
 }
 .peak__frame {
-  height: min(78vh, 940px); aspect-ratio: 9 / 16;
+  height: min(62vh, 760px); aspect-ratio: 9 / 16;
   border-radius: 14px; overflow: clip;
   border: 1px solid rgba(212, 175, 106, .3);
   box-shadow: 0 50px 130px rgba(0, 0, 0, .7), 0 0 90px rgba(212, 175, 106, .1);
@@ -345,11 +346,15 @@ em { font-style: italic; }
 .peak__frame video, .peak__frame img {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000;
 }
-.peak__copy { z-index: 5; }
+.peak__copy {
+  inset-inline: auto; left: 50%; right: auto; translate: -50% 0;
+  bottom: clamp(1.8rem, 5vh, 3.4rem); max-width: min(46rem, 88vw);
+  width: max-content; text-align: center;
+}
 .peak__line {
   font-family: var(--sc-font-display); font-style: italic;
   font-size: clamp(1.35rem, 4.4vw, 2.15rem); line-height: 1.45;
-  text-shadow: 0 2px 22px rgba(0, 0, 0, .8);
+  text-shadow: 0 2px 22px rgba(0, 0, 0, .85), 0 0 46px rgba(0, 0, 0, .6);
 }
 .peak__line + .peak__line { margin-top: 1.1rem; }
 .peak__line--soft { color: rgba(244, 234, 214, .82); }
@@ -358,7 +363,7 @@ em { font-style: italic; }
 /* ============================================================
    ACTO 6 · ESA NOCHE (flow · muro de recuerdos)
    ============================================================ */
-.act--night { padding: clamp(4.5rem, 12vh, 8rem) 0; }
+.act--night { padding: clamp(3.6rem, 9vh, 6.5rem) 0; }
 .night { width: min(1120px, 86vw); margin: 0 auto; text-align: center; }
 .night__title {
   font-family: var(--sc-font-display); font-style: italic; font-weight: 500;
@@ -367,7 +372,7 @@ em { font-style: italic; }
 }
 .full__video {
   position: relative; border-radius: 14px; overflow: clip; margin: 0 auto;
-  width: min(460px, 78vw);
+  width: min(400px, 72vw);
   border: 1px solid rgba(212, 175, 106, .28);
   box-shadow: 0 40px 110px rgba(0, 0, 0, .6);
 }
@@ -400,12 +405,11 @@ em { font-style: italic; }
   display: flex; flex-wrap: wrap; justify-content: center;
   gap: clamp(1rem, 2.6vw, 1.9rem); margin-top: clamp(2.2rem, 6vh, 3.4rem);
 }
-.night__reels .rail__item { width: min(44vw, 300px); }
+.night__reels .rail__item { width: min(38vw, 250px); }
 
 /* ============================================================
    ACTO 7 · LA CANCIÓN (pin + kinetic)
    ============================================================ */
-.song { position: relative; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
 .song__disc {
   position: absolute; top: clamp(4vh, 8vh, 12vh); left: 50%; transform: translateX(-50%);
   width: clamp(96px, 20vw, 150px); aspect-ratio: 1; border-radius: 50%; padding: 7px;
@@ -570,11 +574,11 @@ em { font-style: italic; }
   .turn__photo::after {
     background: linear-gradient(to top, rgba(13, 10, 7, .95) 8%, rgba(13, 10, 7, .25) 55%, transparent 85%);
   }
-  .peak__frame { height: min(56vh, 720px); top: 42%; }
-  .peak__copy { top: auto; bottom: 4vh; left: 6vw; right: 6vw; max-width: none; text-align: center; }
+  .peak__frame { height: min(50vh, 560px); }
+  .peak__copy { width: min(88vw, 46rem); }
   .hero__scrim {
     background:
-      linear-gradient(to top, rgba(13, 10, 7, .9) 0%, rgba(13, 10, 7, .52) 28%, transparent 56%),
-      linear-gradient(to right, rgba(13, 10, 7, .35), transparent 55%);
+      linear-gradient(to top, rgba(13, 10, 7, .95) 0%, rgba(13, 10, 7, .68) 32%, transparent 60%),
+      linear-gradient(to right, rgba(13, 10, 7, .5), transparent 58%);
   }
 }
