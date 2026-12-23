@@ -1,0 +1,6 @@
+# Archivos técnicos del build (no se publican)
+node_modules/
+lab/
+BRIEF.md
+package.json
+package-lock.json

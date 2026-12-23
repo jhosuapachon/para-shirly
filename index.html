@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Para Shirly 🤍 · Feliz cumpleaños</title>
+  <meta name="description" content="Un regalo hecho a mano para la mujer más hermosa del mundo. 23 de diciembre.">
+  <meta property="og:title" content="Para Shirly 🤍 · Feliz cumpleaños">
+  <meta property="og:description" content="Hay algo que necesito contarte… desliza despacio.">
+  <meta property="og:image" content="assets/img/foto08.jpg">
+  <meta name="theme-color" content="#0d0a07">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤍</text></svg>">
+  <link rel="stylesheet" href="assets/vendor/scrollcraft.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ GRANO · ATMÓSFERA ============ -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ PORTADA (gesto inicial · desbloquea la música) ============ -->
+  <div class="gate" id="gate">
+    <canvas class="gate__particles" id="gateParticles" aria-hidden="true"></canvas>
+    <div class="gate__content">
+      <p class="gate__date">23 · 12 · 2026</p>
+      <p class="gate__for">Para Shirly Alexandra Pantoja Pérez</p>
+      <h1 class="gate__title">
+        <span class="gate__line">Hoy nació</span>
+        <span class="gate__line">el amor <em>de mi vida</em></span>
+      </h1>
+      <p class="gate__sub">Te hice algo con las manos y con el alma.<br>Ábrelo con calma, y con sonido. 🔊</p>
+      <button class="gate__btn" id="gateBtn">
+        <span class="gate__btn-ring" aria-hidden="true"></span>
+        <span>Abre tu regalo</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ============ CHROME MÍNIMO ============ -->
+  <header class="chrome" id="chrome">
+    <span class="chrome__mark">Para Shirly</span>
+    <span class="chrome__date">23 · 12</span>
+  </header>
+
+  <!-- ============ EL HILO DE ORO (movimiento firma) ============ -->
+  <svg class="thread" id="thread" viewBox="0 0 40 800" preserveAspectRatio="none" aria-hidden="true">
+    <path class="thread__path" id="threadPath"
+      d="M20 0 Q34 50 20 100 Q6 150 20 200 Q34 250 20 300 Q6 350 20 400 Q34 450 20 500 Q6 550 20 600 Q34 650 20 700 Q6 750 20 800"/>
+    <g id="threadKnots"></g>
+    <path class="thread__heart" id="threadHeart"
+      d="M20 745 C 12 733 2 739 2 750 C 2 762 12 770 20 780 C 28 770 38 762 38 750 C 38 739 28 733 20 745 Z"/>
+  </svg>
+
+  <main>
+
+    <!-- ======== ACTO 1 · APERTURA (parallax + kinetic) ======== -->
+    <section class="act act--hero" data-sc-act="flow" data-sc-drift="#0d0a07">
+      <div class="hero">
+        <div class="hero__planes" aria-hidden="true">
+          <div class="hero__plane hero__plane--sky"><img src="assets/img/foto08.jpg" alt="" width="1145" height="1600" fetchpriority="high"></div>
+          <div class="hero__plane hero__plane--sea"><img src="assets/img/foto08.jpg" alt="" width="1145" height="1600"></div>
+          <div class="hero__plane hero__plane--rock"><img src="assets/img/foto08.jpg" alt="" width="1145" height="1600"></div>
+          <div class="hero__scrim"></div>
+        </div>
+        <div class="hero__copy">
+          <p class="hero__over">23 de diciembre</p>
+          <h1 class="hero__title">
+            <span data-sc-cue="0 0.82 0" data-sc-kinetic="lines">Feliz cumpleaños,</span>
+            <span class="hero__name" data-sc-cue="0 0.82 0" data-sc-kinetic="lines">Shirly</span>
+          </h1>
+          <p class="hero__sub" data-sc-cue="0.16 0.86">Te hice algo con las manos y con el alma.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 2 · ANTES DE TI (pin + kinetic) ======== -->
+    <section class="act act--turn" data-sc-act="pin" data-sc-span="1.7" data-sc-drift="#12100c">
+      <div class="sc-stage turn">
+        <figure class="turn__photo" data-sc-reveal="iris" data-sc-reveal-at="0.52 0.92">
+          <img src="assets/img/foto13.jpg" alt="Shirly de noche, sonriendo" width="1080" height="1350" loading="lazy">
+        </figure>
+        <div class="sc-copy sc-copy--lead turn__copy">
+          <h2 class="turn__quote">
+            <span data-sc-cue="0.04 0.56 0.22 0.22" data-sc-kinetic="lines">Hubo un tiempo en que</span>
+            <span data-sc-cue="0.12 0.6 0.22 0.22" data-sc-kinetic="lines">yo no quería vivir.</span>
+            <span class="turn__line" data-sc-cue="0.55 0.97 0.35 0.1" data-sc-kinetic="lines">…y entonces llegaste tú.</span>
+          </h2>
+          <p class="turn__note" data-sc-cue="0.72 0.97 0.3 0.1">Nos conocimos en la iglesia. Cambié yo, cambiaste tú, y el mundo dejó de ser el mismo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 3 · TÚ (flow + reveal) ======== -->
+    <section class="act act--her" data-sc-act="flow" data-sc-drift="#15100a">
+      <div class="her sc-stack" data-sc-in data-sc-stagger="70">
+        <h2 class="her__title">
+          <span data-sc-cue="0.02 0.5" data-sc-kinetic="lines">El centro de todo</span>
+          <span class="gold" data-sc-cue="0.06 0.55" data-sc-kinetic="lines">siempre eres tú</span>
+        </h2>
+
+        <div class="her__gallery">
+          <figure class="her__ph her__ph--a" data-sc-parallax="-0.5">
+            <img src="assets/img/foto03.jpg" alt="Retrato de Shirly con luces de fondo" width="1203" height="1600" loading="lazy">
+          </figure>
+          <figure class="her__ph her__ph--b" data-sc-parallax="0.4">
+            <img src="assets/img/foto09.jpg" alt="Shirly sonriendo en una cabina de fotos" width="1280" height="1600" loading="lazy">
+          </figure>
+          <figure class="her__ph her__ph--c" data-sc-parallax="-0.3">
+            <img src="assets/img/foto02.jpg" alt="Shirly y Jhosua juntos, un día cualquiera" width="900" height="1600" loading="lazy">
+          </figure>
+        </div>
+
+        <ul class="qualities">
+          <li class="q" data-sc-reveal="up" data-sc-reveal-at="0.12 0.42"><span class="q__word">Valiente</span><span class="q__line">Te enfrentas a todo lo que viene, sin miedo.</span></li>
+          <li class="q" data-sc-reveal="up" data-sc-reveal-at="0.2 0.5"><span class="q__word">Risueña</span><span class="q__line">Tu risa es mi sonido favorito en el mundo.</span></li>
+          <li class="q" data-sc-reveal="up" data-sc-reveal-at="0.28 0.58"><span class="q__word">Cumplidora</span><span class="q__line">Cuando te propones algo, lo logras. Siempre.</span></li>
+          <li class="q" data-sc-reveal="up" data-sc-reveal-at="0.36 0.66"><span class="q__word">Servicial</span><span class="q__line">Tu corazón siempre piensa en los demás.</span></li>
+          <li class="q" data-sc-reveal="up" data-sc-reveal-at="0.44 0.74"><span class="q__word">Amorosa</span><span class="q__line">Me enseñaste lo que es ser amado de verdad.</span></li>
+          <li class="q" data-sc-reveal="up" data-sc-reveal-at="0.52 0.82"><span class="q__word">Fantástica</span><span class="q__line">No hay otra palabra: eres única, Shirly.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 4 · CARTAGENA (pan) ======== -->
+    <section class="act act--rail" data-sc-act="pan" data-sc-span="2.6" data-sc-drift="#12100a">
+      <div class="sc-stage rail-stage">
+        <div class="rail" data-sc-pan="0.06">
+          <div class="rail__intro">
+            <p class="rail__kicker">Agosto</p>
+            <h2 class="rail__title">Cartagena,<br>10 de agosto</h2>
+            <p class="rail__note">La ciudad de los colores, el mar caliente y la noche en la que te prometí todo.</p>
+          </div>
+          <figure class="rail__item">
+            <img src="assets/img/foto01.jpg" alt="Shirly y Jhosua ante la puerta dorada de Cartagena" width="900" height="1600" loading="lazy">
+            <figcaption>la puerta dorada</figcaption>
+          </figure>
+          <figure class="rail__item">
+            <img src="assets/img/foto10.jpg" alt="Shirly en la muralla al atardecer" width="1280" height="1600" loading="lazy">
+            <figcaption>tu silueta contra el atardecer</figcaption>
+          </figure>
+          <figure class="rail__item">
+            <img src="assets/img/foto12.jpg" alt="Beso frente al mar al atardecer" width="1080" height="1440" loading="lazy">
+            <figcaption>y te besé frente al mar</figcaption>
+          </figure>
+          <figure class="rail__item">
+            <img src="assets/img/foto08.jpg" alt="Los dos frente al mar al atardecer" width="1145" height="1600" loading="lazy">
+            <figcaption>el atardecer que me robó el aire</figcaption>
+          </figure>
+          <div class="rail__item rail__reel" data-reel>
+            <video poster="assets/video/video-01-poster.jpg" preload="none" playsinline>
+              <source src="assets/video/video-01.mp4" type="video/mp4">
+            </video>
+            <button class="reel__play" aria-label="Reproducir recuerdo: forever"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+            <span class="rail__tag">forever</span>
+          </div>
+          <div class="rail__item rail__reel" data-reel>
+            <video poster="assets/video/video-04-poster.jpg" preload="none" playsinline>
+              <source src="assets/video/video-04.mp4" type="video/mp4">
+            </video>
+            <button class="reel__play" aria-label="Reproducir recuerdo: mi copiloto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+            <span class="rail__tag">mi copiloto</span>
+          </div>
+          <div class="rail__outro">
+            <p>y todos esos días que volvería a vivir contigo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 5 · EL PEDIDO (scrub · PICO) ======== -->
+    <section class="act act--peak" data-sc-act="scrub" data-sc-span="3.2" data-sc-dwell="0.35" data-sc-drift="#0a0806">
+      <div class="sc-stage peak">
+        <div class="peak__center">
+          <figure class="peak__frame" data-sc-cue="0.18 1 0.22 0">
+            <video data-sc-scrub data-sc-src="assets/video/pedido-scrub.mp4" data-sc-src-mobile="assets/video/pedido-scrub-m.mp4" muted playsinline></video>
+            <img class="sc-stage__poster" src="assets/video/pedido-scrub-poster.jpg" alt="El momento en que Jhosua le pidió matrimonio a Shirly" width="608" height="1080">
+          </figure>
+        </div>
+        <div class="sc-copy sc-copy--trail peak__copy">
+          <p class="peak__line" data-sc-cue="0.22 0.5 0.3 0.3">«Estoy completamente comprometido contigo.»</p>
+          <p class="peak__line peak__line--soft" data-sc-cue="0.42 0.72 0.3 0.3">Quiero estar contigo para toda la vida.</p>
+          <p class="peak__line peak__line--gold" data-sc-cue="0.8 1 0.25 0">Y dijiste que sí.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 6 · ESA NOCHE (flow · muro de recuerdos) ======== -->
+    <section class="act act--night" data-sc-act="flow">
+      <div class="night sc-stack" data-sc-in data-sc-stagger="80">
+        <h2 class="night__title">Esa noche</h2>
+
+        <div class="full__video" data-reel>
+          <video poster="assets/video/video-pedido-poster.jpg" preload="none" playsinline>
+            <source src="assets/video/video-pedido.mp4" type="video/mp4">
+          </video>
+          <button class="reel__play reel__play--big" aria-label="Reproducir el video completo del pedido">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          </button>
+          <span class="rail__tag">57 segundos que cambiaron nuestra vida</span>
+        </div>
+
+        <p class="full__note">Esa noche, frente al mar y con la ciudad de fondo, te pedí que fueras mía para siempre.</p>
+
+        <div class="night__grid">
+          <figure class="night__ph">
+            <img src="assets/img/foto05.jpg" alt="La mano de Shirly con el anillo, Jhosua celebrando al fondo" width="1120" height="1600" loading="lazy">
+            <figcaption>capítulo I</figcaption>
+          </figure>
+          <figure class="night__ph">
+            <img src="assets/img/foto06.jpg" alt="La cena romántica junto al mar" width="1182" height="1600" loading="lazy">
+            <figcaption>pequeños milagros</figcaption>
+          </figure>
+          <figure class="night__ph">
+            <img src="assets/img/foto04.jpg" alt="Shirly enseñando el anillo mientras Jhosua la besa" width="1150" height="1600" loading="lazy">
+            <figcaption>so dreamlike</figcaption>
+          </figure>
+          <figure class="night__ph">
+            <img src="assets/img/foto11.jpg" alt="Shirly mostrando el anillo: I said yes" width="1080" height="1440" loading="lazy">
+            <figcaption>I said, Yes!</figcaption>
+          </figure>
+        </div>
+
+        <div class="night__reels">
+          <div class="rail__item rail__reel" data-reel>
+            <video poster="assets/video/video-02-poster.jpg" preload="none" playsinline>
+              <source src="assets/video/video-02.mp4" type="video/mp4">
+            </video>
+            <button class="reel__play" aria-label="Reproducir recuerdo: la noche del sí"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+            <span class="rail__tag">la noche del sí</span>
+          </div>
+          <div class="rail__item rail__reel" data-reel>
+            <video poster="assets/video/video-03-poster.jpg" preload="none" playsinline>
+              <source src="assets/video/video-03.mp4" type="video/mp4">
+            </video>
+            <button class="reel__play" aria-label="Reproducir recuerdo: perfecta como eres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+            <span class="rail__tag">perfecta como eres</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 7 · NUESTRA CANCIÓN (pin + kinetic) ======== -->
+    <section class="act act--song" data-sc-act="pin" data-sc-span="1.6" data-sc-drift="#1a120b">
+      <div class="sc-stage song">
+        <div class="song__disc" aria-hidden="true"><div class="song__disc-in"></div></div>
+        <div class="sc-copy sc-copy--center song__copy">
+          <h2 class="song__title" data-sc-cue="0 0.9 0.3 0.1" data-sc-kinetic="lines">Sabes una cosa…</h2>
+          <p class="song__line" data-sc-cue="0.14 0.52 0.3 0.3"><em>Te elijo a ti.</em> Hoy, mañana y todos los días que me queden.</p>
+          <p class="song__line" data-sc-cue="0.34 0.72 0.3 0.3">Eres mi oración favorita y la respuesta a todo lo que pedí.</p>
+          <p class="song__line" data-sc-cue="0.54 0.92 0.3 0.1">Si la vida me pregunta otra vez por ti, <em>otra vez digo que sí.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 8 · 23 (count) ======== -->
+    <section class="act act--age" data-sc-act="flow" data-sc-drift="#0d0a07">
+      <div class="age sc-stack" data-sc-in data-sc-stagger="80">
+        <p class="age__big" aria-label="23 años"><span class="sc-nums" data-sc-count="0 23" data-sc-count-at="0.05 0.5">0</span></p>
+        <h2 class="age__title">23 años de la mujer<br>más hermosa del mundo</h2>
+        <div class="countdown" id="countdown">
+          <p class="countdown__label" id="cdLabel">Cuenta regresiva para tu día</p>
+          <div class="countdown__grid">
+            <div class="countdown__unit"><span id="cdDays">00</span><small>días</small></div>
+            <div class="countdown__unit"><span id="cdHours">00</span><small>horas</small></div>
+            <div class="countdown__unit"><span id="cdMinutes">00</span><small>min</small></div>
+            <div class="countdown__unit"><span id="cdSeconds">00</span><small>seg</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ACTO 9 · LA CARTA (cierre · magnet) ======== -->
+    <section class="act act--letter" data-sc-act="flow" id="close">
+      <canvas class="fireworks" id="fireworks" aria-hidden="true"></canvas>
+      <div class="letter-wrap sc-stack" data-sc-in data-sc-stagger="90">
+        <h2 class="letter__title">
+          <span>Feliz cumpleaños,</span>
+          <span class="gold">amor mío</span>
+        </h2>
+        <article class="letter">
+          <p>Amor mío,</p>
+          <p>Hoy cumples <strong>23 años</strong> y yo sigo sin entender cómo tuve la suerte de encontrarte. Llegaste a mi vida cuando menos lo esperaba y la cambiaste por completo. Donde había oscuridad, pusiste luz. Donde había miedo, pusiste valentía. Donde había silencio, pusiste tu risa.</p>
+          <p>Admiro que cuando te propones algo, lo logras. Admiro tu valentía, tu forma de servir a los demás, ese corazón tan tierno y tan tuyo. Eres, sin duda, lo más bonito que Dios ha puesto en mi camino.</p>
+          <p>Gracias por decir que sí. Gracias por caminar conmigo hacia todo lo que viene. Prometo cuidarte, hacerte reír, defenderte y elegirte cada día de mi vida.</p>
+          <p>Que este nuevo año de vida te traiga todo lo que mereces, y que yo esté ahí, a tu lado, para celebrarlo contigo.</p>
+          <p class="letter__sign">Atentamente,<br><span class="letter__name">Jhosua Pachón</span><br><span class="letter__role">tu futuro esposo</span></p>
+        </article>
+
+        <figure class="letter__photo">
+          <img src="assets/img/foto07.jpg" alt="Shirly y Jhosua mostrando el anillo de compromiso" width="1192" height="1600" loading="lazy">
+          <figcaption>para toda la vida 🤍</figcaption>
+        </figure>
+
+        <p class="letter__big">Te amo, Shirly.</p>
+        <button class="cta" id="replayBtn" data-sc-magnet="0.28"><span>Volver a verlo ✨</span></button>
+        <footer class="footer">hecho a mano, con todo mi amor · 23 · 12 · 2026</footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ REPRODUCTOR (la canción) ============ -->
+  <div class="player" id="player">
+    <button class="player__toggle" id="playerToggle" aria-label="Pausar o reproducir la canción">
+      <span class="player__vinyl"></span>
+    </button>
+    <div class="player__meta">
+      <span class="player__title">Sabes una cosa</span>
+      <span class="player__artist">Luis Miguel</span>
+      <div class="player__bar"><div class="player__progress" id="playerProgress"></div></div>
+    </div>
+  </div>
+  <audio id="audio" src="assets/audio/sabes-una-cosa.mp3" loop preload="auto"></audio>
+
+  <script src="assets/vendor/scrollcraft.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
