@@ -50,6 +50,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img, video { display: block; max-width: 100%; }
+/* Las fotos se ven COMPLETAS con su proporción natural: height:auto
+   es obligatorio o el atributo height del HTML las estira (bug iPhone). */
+img { height: auto; }
 ::selection { background: rgba(212, 175, 106, .35); color: var(--cream); }
 h1, h2, h3 { font-family: var(--sc-font-display); font-weight: 500; letter-spacing: -.012em; }
 em { font-style: italic; }
@@ -210,16 +213,14 @@ em { font-style: italic; }
    La caja del stage la maneja el motor: aquí solo estética.
    ============================================================ */
 .turn__photo {
-  position: absolute; right: 0; top: 0; bottom: 0;
-  width: min(52%, 620px); overflow: clip;
+  position: absolute; right: clamp(18px, 5vw, 64px); top: 50%; translate: 0 -50%;
+  width: min(40%, 420px); aspect-ratio: 4 / 5;
+  border: 1px solid rgba(212, 175, 106, .3); border-radius: 4px; overflow: clip;
+  box-shadow: 0 40px 110px rgba(0, 0, 0, .55);
 }
 .turn__photo img {
-  width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%;
-  filter: saturate(.92) brightness(.82);
-}
-.turn__photo::after {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(to right, rgba(13, 10, 7, .92), rgba(13, 10, 7, .1) 42%, transparent 70%);
+  width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%;
+  filter: saturate(.95) brightness(.92);
 }
 .turn__copy { z-index: 5; }
 .turn__quote {
@@ -255,10 +256,9 @@ em { font-style: italic; }
   box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
   transition: transform .9s var(--ease-out), box-shadow .9s;
 }
-.her__ph img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 4.1; }
+.her__ph img { width: 100%; height: auto; }
 .her__ph:hover { box-shadow: 0 40px 90px rgba(0, 0, 0, .6), 0 0 60px rgba(212, 175, 106, .12); }
 .her__ph--b { margin-top: clamp(1.8rem, 5vw, 5rem); }
-.her__ph--b img { aspect-ratio: 3 / 3.4; }
 
 .qualities { list-style: none; border-top: 1px solid rgba(212, 175, 106, .18); }
 .q {
@@ -297,10 +297,8 @@ em { font-style: italic; }
   border: 1px solid rgba(212, 175, 106, .2);
   background: var(--sc-surface);
 }
-.rail__item img, .rail__item video {
-  width: 100%; aspect-ratio: 3 / 4; object-fit: cover;
-  filter: saturate(.94) contrast(1.03) brightness(.92);
-}
+.rail__item img { width: 100%; height: auto; }
+.rail__item video { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #000; }
 .rail__item figcaption, .rail__tag {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 2.2rem 1.1rem .95rem;
   font-family: var(--sc-font-display); font-style: italic; font-size: clamp(1rem, 3.2vw, 1.22rem);
@@ -395,7 +393,7 @@ em { font-style: italic; }
 .night__ph:nth-child(odd) { rotate: -1.6deg; }
 .night__ph:nth-child(even) { rotate: 1.6deg; }
 .night__ph:hover { transform: translateY(-6px); rotate: 0deg; box-shadow: 0 40px 90px rgba(0, 0, 0, .6), 0 0 50px rgba(212, 175, 106, .12); }
-.night__ph img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.night__ph img { width: 100%; height: auto; }
 .night__ph figcaption {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 2.1rem 1rem .85rem;
   font-family: var(--sc-font-display); font-style: italic; font-size: 1.02rem;
@@ -501,7 +499,7 @@ em { font-style: italic; }
   border-radius: 4px; overflow: clip; position: relative;
   border: 1px solid rgba(212, 175, 106, .25); box-shadow: 0 40px 100px rgba(0, 0, 0, .5);
 }
-.letter__photo img { width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; }
+.letter__photo img { width: 100%; height: auto; }
 .letter__photo figcaption {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 2.2rem 1.2rem 1rem;
   font-family: var(--sc-font-display); font-style: italic; font-size: 1.15rem;
@@ -570,12 +568,12 @@ em { font-style: italic; }
    AJUSTES MÓVIL
    ============================================================ */
 @media (max-width: 860px) {
-  .turn__photo { width: 62%; opacity: .8; }
-  .turn__photo::after {
-    background: linear-gradient(to top, rgba(13, 10, 7, .95) 8%, rgba(13, 10, 7, .25) 55%, transparent 85%);
-  }
+  .turn__photo { width: 58vw; top: 9vh; translate: 0 0; }
   .peak__frame { height: min(50vh, 560px); }
   .peak__copy { width: min(88vw, 46rem); }
+  .her__gallery { grid-template-columns: 1fr 1fr; }
+  .her__ph--a { grid-column: 1 / -1; }
+  .her__ph--b { margin-top: 0; }
   .hero__scrim {
     background:
       linear-gradient(to top, rgba(13, 10, 7, .95) 0%, rgba(13, 10, 7, .68) 32%, transparent 60%),
